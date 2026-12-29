@@ -1,0 +1,14 @@
+---
+import BaseHead from "../components/BaseHead.astro";
+const {header, title} = Astro.props
+---
+
+<html lang="en">
+<head>
+    <BaseHead title={title}/>
+</head>
+<body>
+    <div class="text-8xl">{header}</div>
+    <slot />
+</body>
+</html>
